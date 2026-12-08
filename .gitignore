@@ -1,0 +1,14 @@
+# Holds machine-specific install paths.
+Directory.Build.targets
+
+[Bb]in/
+[Oo]bj/
+/build/
+/dist/
+/*.zip
+
+.vs/
+.idea/
+*.user
+*.suo
+*.DotSettings.user

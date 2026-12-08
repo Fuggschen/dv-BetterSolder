@@ -1,0 +1,10 @@
+{
+	"Id": "BetterSolder",
+	"Version": "1.0.0",
+	"DisplayName": "Better Solder",
+	"Author": "Fuggschen",
+	"AssemblyName": "BetterSolder.dll",
+	"EntryMethod": "BetterSolder.Main.Load",
+	"HomePage": "https://www.nexusmods.com/derailvalley/mods/1910",
+	"Repository": "https://raw.githubusercontent.com/Fuggschen/dv-BetterSolder/refs/heads/main/repository.json"
+}
